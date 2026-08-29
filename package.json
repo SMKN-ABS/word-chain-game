@@ -1,0 +1,20 @@
+{
+  "name": "word-chain-game",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "dev:client": "vite --host 0.0.0.0",
+    "room-server": "node room-server.mjs",
+    "build": "vite build",
+    "start": "node room-server.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest",
+    "vite": "latest",
+    "ws": "^8.21.3"
+  }
+}
